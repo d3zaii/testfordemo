@@ -1,0 +1,8 @@
+{
+  "name": "Mada Atelier — Dubai Architecture & Interior Design",
+  "description": "Minimalist luxury architecture and interior design studio in Dubai Design District crafting calm residential villas, penthouses, cultural pavilions, and hospitality spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
